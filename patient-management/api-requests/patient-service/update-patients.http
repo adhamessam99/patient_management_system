@@ -1,0 +1,11 @@
+### Update an existing patient entity
+PUT http://127.0.0.1:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "adham essam",
+  "email": "adham89@gmail.com",
+  "dateOfBirth": "1995-03-12",
+  "address": "123 Main St, Springfield"
+}

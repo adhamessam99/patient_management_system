@@ -1,0 +1,9 @@
+### login request to retrieve a token
+POST http://localhost:4005/login
+content-type: application/json
+
+{
+  "email" : "emily.davis@example.com",
+  "password": "password"
+}
+

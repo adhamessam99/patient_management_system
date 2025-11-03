@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "billing";
+
+service BillingService {
+  rpc CreateBillingAccount (BillingRequest) returns (BillingResponse);
+}
+
+message BillingRequest {
+  string patientId = 1;
+  string name = 2;
+  string email = 3;
+}
+
+message BillingResponse {
+  string accountId = 1;
+  string status = 2;
+}
+
+
+
+
+    PS D:\patient-management-project\patient-management\patient-service>
+PS D:\patient-management-project\patient-management\patient-service> docker pull bitnami/kafka:3.6.1
+
+    What's next:
+View a summary of image vulnerabilities and recommendations → docker scout quickview bitnami/kafka:3.6.1
+    Error response from daemon: manifest for bitnami/kafka:3.6.1 not found: manifest unknown: manifest unknown
+    PS D:\patient-management-project\patient-management\patient-service>
+this is the env variable i want to use for it
+    and this is the bind ports
+    9092:9092 9094:9094
